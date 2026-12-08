@@ -1,0 +1,3 @@
+#!/bin/bash
+
+apt remove --purge --autoremove libreoffice-common kmail snap -y
