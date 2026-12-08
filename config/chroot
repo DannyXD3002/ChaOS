@@ -16,10 +16,10 @@ LB_UNION_FILESYSTEM="overlay"
 LB_INTERACTIVE="false"
 
 # Set keyring packages
-LB_KEYRING_PACKAGES="debian-archive-keyring"
+LB_KEYRING_PACKAGES="ubuntu-keyring"
 
 # Set kernel flavour to use (with arch)
-LB_LINUX_FLAVOURS_WITH_ARCH="amd64"
+LB_LINUX_FLAVOURS_WITH_ARCH="generic"
 
 # Set kernel packages to use
 LB_LINUX_PACKAGES="linux-image"

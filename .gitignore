@@ -3,3 +3,8 @@ auto/
 local/
 .lock
 chroot/
+cache/
+*.iso
+binary*
+chroot*
+live*
